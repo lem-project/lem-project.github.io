@@ -85,7 +85,7 @@ fd
 ### Install SBCL and ncurses library
 - Debian-like distro
 ```
-sudo apt install sbcl libncurses5-dev build-essential fd-find
+sudo apt install sbcl libncurses5-dev build-essential fd-find libenchant-2-dev
 ```
 
 - Fedora

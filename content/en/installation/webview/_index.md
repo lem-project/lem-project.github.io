@@ -31,7 +31,7 @@ Optional but advised:
 - **Debian**-like distro
 
 ```
-sudo apt install sbcl build-essential libgtk-4-dev libwebkitgtk-6.0-dev libvterm-dev fd-find
+sudo apt install sbcl build-essential libgtk-4-dev libwebkitgtk-6.0-dev libvterm-dev fd-find libenchant-2-dev
 ```
 
 - **Fedora**-like distro
